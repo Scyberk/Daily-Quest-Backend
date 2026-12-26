@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# NestJS build & compiled output
+dist/
+build/
+*.tsbuildinfo
+
+# Environment variables (protects DATABASE_URL and API keys)
+.env
+.env.*
+*.env
+!.env.example
+
+# Prisma (if using a custom output path in schema.prisma)
+src/generated/
+prisma/generated/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing & coverage
+coverage/
+.nyc_output/
+
+# IDEs & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
